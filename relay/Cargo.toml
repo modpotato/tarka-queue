@@ -1,0 +1,11 @@
+[package]
+name = "tarka-relay"
+version = "0.1.0"
+edition = "2024"
+description = "Optional loopback TCP relay for tarka-queue"
+license = "MIT"
+repository = "https://github.com/modpotato/tarka-queue"
+publish = false
+
+[dependencies]
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt"] }
